@@ -1,0 +1,36 @@
+# AI 智慧型眼鏡
+
+> 2024 年開發中的 AI 眼鏡：插 SIM 卡獨立上網、影像辨識、手勢控制。
+> 目標是取代手機。
+
+[![Public](https://img.shields.io/badge/狀態-開發中-yellow)](#)
+[![License](https://img.shields.io/badge/授權-未定-lightgrey)](#)
+
+## 展示影片
+
+<video src="https://raw.githubusercontent.com/mcyy23633/ai-smart-glasses/main/videos/ai-smart-glasses-2024-03.mp4" controls width="640"></video>
+
+49 秒展示影片（2024-03-16），檔案在 [videos/ai-smart-glasses-2024-03.mp4](videos/ai-smart-glasses-2024-03.mp4)。
+
+## 這個計畫在做什麼
+
+一副想取代手機的 AI 智慧型眼鏡：
+
+- **獨立上網、打電話**：插 SIM 卡，不用連 WiFi 就能上網和打電話
+- **看得懂東西**：影像辨識每秒 2–3 張，還在優化中
+- **用手勢控制**：希望用 VR 開發經驗裡的手勢追蹤來控制眼鏡
+
+詳細的建造紀錄在 [notes/ai-smart-glasses.md](notes/ai-smart-glasses.md)。
+
+## 還沒解決的問題
+
+- 螢幕還在很擋路的階段，適合的分光稜鏡不知道去哪裡買
+- 開發中的問題一大堆
+- 目前的控制方式依然是遠端控制
+
+## 相關專案
+
+- [ai-research](https://github.com/mcyy23633/ai-research) — AI 進化史、電路與數位邏輯、第一代人形人工智能的筆記
+- 第一代人形人工智能（ai-research 的 [notes/humanoid-gen1.md](https://github.com/mcyy23633/ai-research/blob/main/notes/humanoid-gen1.md)）和這副眼鏡是同一條線：視覺辨識、邊緣運算、穿戴裝置
+
+原始貼文：[Facebook 2024-03-16](https://facebook.com/100000305632002/posts/pfbid0aXpsLFU7hmaJT7ZQw42oWmwo9LU5YoWAanG8pAmGQmnfR1BBkeLWTBVnGMDWkGQVl/)
