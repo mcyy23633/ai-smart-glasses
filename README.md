@@ -8,7 +8,10 @@
 
 ## 展示影片
 
-<video src="https://raw.githubusercontent.com/mcyy23633/ai-smart-glasses/main/videos/ai-smart-glasses-2024-03.mp4" controls width="640"></video>
+
+
+https://github.com/user-attachments/assets/17323130-840a-4e91-bd17-4621005d58fb
+
 
 49 秒展示影片（2024-03-16），檔案在 [videos/ai-smart-glasses-2024-03.mp4](videos/ai-smart-glasses-2024-03.mp4)。
 
