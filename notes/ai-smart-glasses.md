@@ -24,7 +24,7 @@ AI 智慧型眼鏡；SIM 卡獨立上網；影像辨識；手勢控制；穿戴�
 
 
 
-https://github.com/user-attachments/assets/c8117061-13d5-4cc5-a384-35994b242cde
+https://github.com/user-attachments/assets/17323130-840a-4e91-bd17-4621005d58fb
 
 
 49 秒展示影片（2024-03-16）。影片檔案在 [videos/ai-smart-glasses-2024-03.mp4](../videos/ai-smart-glasses-2024-03.mp4)。
